@@ -1,0 +1,12 @@
+install venv 
+otherwise all projects same packages 
+
+A > Flask 2 
+B > Flask 3  #with venv //we call it virtual environment 
+
+to setup venv :
+    python3 -m venv venv 
+    source venv/bin/activate 
+
+
+pip install flask  sqlalchemy pymysql openai pyPDF2 python-docx
